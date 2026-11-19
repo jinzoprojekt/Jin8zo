@@ -45,6 +45,10 @@ Krótkie, robocze nagrania demonstracyjne przedstawiające działanie moich auto
 ### 8. AI Meeting Intelligence – Automatyczna Transkrypcja, Analiza Spotkań i Generowanie Raportów (n8n + AI)
 * **Opis:** Workflow zbudowany w n8n, automatyzujący analizę nagrań audio i wideo ze spotkań. Po dodaniu nagrania do Google Drive system wykorzystuje AssemblyAI do automatycznej transkrypcji i identyfikacji mówców, a następnie OpenAI (GPT-4.1-mini) do analizy treści, wyodrębniania podsumowań, decyzji, zadań i potencjalnych ryzyk. Wyniki są automatycznie zapisywane w Google Docs i Google Sheets, a gotowy raport wysyłany e-mailem przez Gmail.
 * **Wideo:** [Obejrzyj prezentację na YouTube](https://youtu.be/cLjachuNYso)
+
+### 9. AI Competitive & Market Intelligence Agent – Automatyczny Monitoring Stron Internetowych, Analiza Rynku i Raporty Wywiadu Biznesowego (n8n + AI)
+* **Opis:** Prezentacja autorskiego agenta AI zbudowanego w n8n. System automatycznie monitoruje wskazane strony internetowe firm, pobiera ich zawartość i porównuje ją z wcześniej zapisanymi wersjami. Wykorzystuje OpenAI (GPT-4.1-mini) do analizy wykrytych zmian, oceny ich znaczenia biznesowego oraz identyfikacji potencjalnych szans, zagrożeń i wpływu na rynek. Wyniki analizy są zapisywane w Google Sheets, a w przypadku wykrycia istotnych zmian system wysyła szczegółowy raport e-mail przez Gmail.
+* **Wideo:** [Obejrzyj prezentację na YouTube](https://youtu.be/5YzL-iVh_Pw)
   
 <br>
 
@@ -104,3 +108,7 @@ Short, hands-on demonstration videos presenting custom automation projects and A
 * **Video:** [Watch presentation on YouTube](https://youtu.be/cLjachuNYso)
 
 --- 
+
+### 9. AI Competitive & Market Intelligence Agent – Automated Website Monitoring, Market Analysis & Intelligence Reports (n8n + AI)
+* **Description:** Showcase of a custom AI agent built in n8n. The system automatically monitors selected company websites, retrieves their content, and compares it against previously stored versions. It uses OpenAI (GPT-4.1-mini) to analyze detected changes, assess their business significance, and identify potential opportunities, threats, and market impact. Analysis results are stored in Google Sheets, and when significant changes are detected, the system sends a detailed email report via Gmail.
+* **Video:** [Watch presentation on YouTube](https://youtu.be/5YzL-iVh_Pw)
