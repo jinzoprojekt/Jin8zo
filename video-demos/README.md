@@ -52,7 +52,7 @@ Krótkie, robocze nagrania demonstracyjne przedstawiające działanie moich auto
 
 ### 10. Excel Report Builder – Automatyczne Generowanie Raportów Excel na Podstawie Danych z Plików (n8n)
 * **Opis:** Prezentacja automatyzacji zbudowanej w n8n, która usprawnia przygotowywanie cyklicznych raportów Excel. System przyjmuje plik z danymi, przetwarza jego zawartość i automatycznie uzupełnia wcześniej przygotowany szablon raportu. Szablon można dostosować do indywidualnych wymagań, zmieniając zakładki, kolumny i formatowanie. W przykładowej wersji raport został podzielony na podsumowanie sprzedaży, zestawienie produktów, zestawienie klientów oraz porównanie miesięczne. Gotowy plik Excel jest automatycznie generowany i wysyłany na wskazany adres e-mail. Całość działa bez wykorzystania AI, dzięki czemu nie generuje kosztów związanych z tokenami.
-* **Wideo:** [Obejrzyj prezentację na YouTube](https://youtu.be/IXLjSVNo_E0)
+* **Wideo:** [Obejrzyj prezentację na YouTube](https://youtu.be/N-ofs89MnQ0)
   
 <br>
 
@@ -121,4 +121,4 @@ Short, hands-on demonstration videos presenting custom automation projects and A
 
 ### 10. Excel Report Builder – Automated Excel Report Generation from Data Files (n8n)
 * **Description:** Showcase of an automation built in n8n that streamlines the preparation of recurring Excel reports. The system accepts a data file, processes its contents, and automatically populates a predefined report template. The template can be customized to meet specific requirements by changing worksheets, columns, and formatting. In this example, the report is divided into four sections: sales summary, product breakdown, customer breakdown, and monthly comparison. Once the data is processed, the system generates a completed Excel file and automatically sends it to a specified email address. The entire workflow operates without AI, so there are no AI token costs.
-* **Video:** [Watch presentation on YouTube](https://youtu.be/IXLjSVNo_E0)
+* **Video:** [Watch presentation on YouTube](https://youtu.be/N-ofs89MnQ0)
