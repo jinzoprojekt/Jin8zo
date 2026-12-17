@@ -49,6 +49,10 @@ Krótkie, robocze nagrania demonstracyjne przedstawiające działanie moich auto
 ### 9. AI Competitive & Market Intelligence Agent – Automatyczny Monitoring Stron Internetowych, Analiza Rynku i Raporty Wywiadu Biznesowego (n8n + AI)
 * **Opis:** Prezentacja autorskiego agenta AI zbudowanego w n8n. System automatycznie monitoruje wskazane strony internetowe firm, pobiera ich zawartość i porównuje ją z wcześniej zapisanymi wersjami. Wykorzystuje OpenAI (GPT-4.1-mini) do analizy wykrytych zmian, oceny ich znaczenia biznesowego oraz identyfikacji potencjalnych szans, zagrożeń i wpływu na rynek. Wyniki analizy są zapisywane w Google Sheets, a w przypadku wykrycia istotnych zmian system wysyła szczegółowy raport e-mail przez Gmail.
 * **Wideo:** [Obejrzyj prezentację na YouTube](https://youtu.be/5YzL-iVh_Pw)
+
+### 10. Excel Report Builder – Automatyczne Generowanie Raportów Excel na Podstawie Danych z Plików (n8n)
+* **Opis:** Prezentacja automatyzacji zbudowanej w n8n, która usprawnia przygotowywanie cyklicznych raportów Excel. System przyjmuje plik z danymi, przetwarza jego zawartość i automatycznie uzupełnia wcześniej przygotowany szablon raportu. Szablon można dostosować do indywidualnych wymagań, zmieniając zakładki, kolumny i formatowanie. W przykładowej wersji raport został podzielony na podsumowanie sprzedaży, zestawienie produktów, zestawienie klientów oraz porównanie miesięczne. Gotowy plik Excel jest automatycznie generowany i wysyłany na wskazany adres e-mail. Całość działa bez wykorzystania AI, dzięki czemu nie generuje kosztów związanych z tokenami.
+* **Wideo:** [Obejrzyj prezentację na YouTube](https://youtu.be/IXLjSVNo_E0)
   
 <br>
 
@@ -112,3 +116,9 @@ Short, hands-on demonstration videos presenting custom automation projects and A
 ### 9. AI Competitive & Market Intelligence Agent – Automated Website Monitoring, Market Analysis & Intelligence Reports (n8n + AI)
 * **Description:** Showcase of a custom AI agent built in n8n. The system automatically monitors selected company websites, retrieves their content, and compares it against previously stored versions. It uses OpenAI (GPT-4.1-mini) to analyze detected changes, assess their business significance, and identify potential opportunities, threats, and market impact. Analysis results are stored in Google Sheets, and when significant changes are detected, the system sends a detailed email report via Gmail.
 * **Video:** [Watch presentation on YouTube](https://youtu.be/5YzL-iVh_Pw)
+
+--- 
+
+### 10. Excel Report Builder – Automated Excel Report Generation from Data Files (n8n)
+* **Description:** Showcase of an automation built in n8n that streamlines the preparation of recurring Excel reports. The system accepts a data file, processes its contents, and automatically populates a predefined report template. The template can be customized to meet specific requirements by changing worksheets, columns, and formatting. In this example, the report is divided into four sections: sales summary, product breakdown, customer breakdown, and monthly comparison. Once the data is processed, the system generates a completed Excel file and automatically sends it to a specified email address. The entire workflow operates without AI, so there are no AI token costs.
+* **Video:** [Watch presentation on YouTube](https://youtu.be/IXLjSVNo_E0)
